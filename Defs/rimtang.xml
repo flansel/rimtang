@@ -1,0 +1,42 @@
+<Defs>
+    <ThingDef ParentName="LampBase">
+        <defName>Rimtang</defName>
+        <label>rimtang</label>
+        <description>It's the item of the summer.</description>
+        <designationHotKey>Misc11</designationHotKey>
+        <graphicData>
+            <texPath>rimtang/rimtang</texPath>
+            <shadowData>
+                <volume>(0.3, 0.6, 0.3)</volume>
+                <offset>(0,0,-0.1)</offset>
+            </shadowData>
+        </graphicData>
+        <costList>
+            <Steel>20</Steel>
+        </costList>
+        <statBases>
+            <Mass>4</Mass>
+            <StyleDominance MayRequire="Ludeon.RimWorld.Ideology">5</StyleDominance>
+        </statBases>
+        <uiOrder>2990</uiOrder>
+        <comps>
+            <li Class="CompProperties_Power">
+                <compClass>CompPowerTrader</compClass>
+                <basePowerConsumption>30</basePowerConsumption>
+                <powerUpgrades>
+                    <li>
+                        <researchProject>ColoredLights</researchProject>
+                        <factor>0.5</factor>
+                    </li>
+                </powerUpgrades>
+            </li>
+            <li Class="CompProperties_Styleable" />
+            <li Class="CompProperties_Glower">
+                <glowRadius>12</glowRadius>
+                <glowColor>(214,148,94,0)</glowColor>
+                <colorPickerEnabled>true</colorPickerEnabled>
+                <darklightToggle>true</darklightToggle>
+            </li>
+        </comps>
+    </ThingDef>
+</Defs>
